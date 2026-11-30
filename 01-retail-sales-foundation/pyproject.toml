@@ -1,0 +1,15 @@
+[project]
+name = "01-retail-sales-foundation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sfc-gh-jluscombe", email = "jeremy.luscombe@snowflake.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "faker>=40.63.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
